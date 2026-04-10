@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+env.bak/
+venv.bak/
+
+# Datasets and outputs
+data/*.conll
+data/dataset_stats.json
+
+# Model checkpoints and results
+results/*
+!results/.gitkeep
+
+# macOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# PyTorch
+*.pt
+*.pth
+*.bin
+
+# HuggingFace Cache
+.cache/
+huggingface/
